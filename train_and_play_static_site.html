@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Train & Play – Push Or Pass</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background: #f4f6f8; }
+    header { background: #1e88e5; color:white; padding:20px; text-align:center; }
+    nav { background:#1565c0; padding:10px; text-align:center; }
+    nav a { color:white; margin:0 10px; text-decoration:none; font-weight:bold; }
+    .section { padding:40px; background:white; margin:20px; border-radius:10px; box-shadow:0 4px 8px rgba(0,0,0,0.1); }
+    .card { background:#f9f9f9; padding:20px; border-radius:10px; margin:10px 0; box-shadow:0 2px 4px rgba(0,0,0,0.1); }
+    .card button { padding:10px 20px; background:#1e88e5; color:white; border:none; border-radius:5px; cursor:pointer; }
+    .card button:hover { background:#1565c0; }
+    input, textarea { width:100%; padding:10px; margin:5px 0; border-radius:5px; border:1px solid #ccc; }
+    footer { background:#0d47a1; color:white; text-align:center; padding:20px; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Train & Play</h1>
+  <p>Et treningsbrettspill for barn og familier</p>
+</header>
+<nav>
+  <a href="#home">Hjem</a>
+  <a href="#shop">Butikk</a>
+  <a href="#support">Support</a>
+</nav>
+
+<div class="section" id="home">
+  <h2>Velkommen!</h2>
+  <p>Hold barn og familier aktive med vårt morsomme treningsbrettspill.</p>
+</div>
+
+<div class="section" id="shop">
+  <h2>Butikk</h2>
+  <div class="card">
+    <h3>Push Or Pass: Brettspill</h3>
+    <p>Pris: 150 kr</p>
+    <a href="#" onclick="alert('Vipps-link for 150kr legges her')"><button>Kjøp Nå</button></a>
+  </div>
+  <div class="card">
+    <h3>Ekstra Pakke</h3>
+    <p>Inkluderer: 6 brikker, 1 terning, 1 regelbok</p>
+    <p>Pris: 20 kr</p>
+    <a href="#" onclick="alert('Vipps-link for 20kr legges her')"><button>Kjøp Nå</button></a>
+  </div>
+</div>
+
+<div class="section" id="support">
+  <h2>Support</h2>
+  <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+    <input type="text" name="name" placeholder="Navn" required>
+    <input type="email" name="email" placeholder="E-post" required>
+    <textarea name="message" placeholder="Skriv inn meldingen din her" rows="5" required></textarea>
+    <button type="submit">Send Support Ticket</button>
+  </form>
+</div>
+
+<footer>
+  © 2026 Train & Play
+</footer>
+</body>
+</html>
